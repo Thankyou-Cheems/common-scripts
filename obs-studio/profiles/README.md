@@ -16,6 +16,10 @@ server URLs and stream keys. Copy only the profile files here into:
 %APPDATA%\obs-studio\basic\profiles\<profile-dir>\
 ```
 
+Before recording, set the recording folder in OBS under Settings > Output.
+The paths in `basic.ini` belong to the original Windows installation. Keep
+your own account settings and stream keys outside this directory.
+
 Current assumptions:
 
 - Canvas: 1920x1080
